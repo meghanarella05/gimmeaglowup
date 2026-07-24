@@ -1,0 +1,10 @@
+{
+  "name": "gimmeaglowup",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AI-powered product recommendation pipeline for style, color, and budget matching.",
+  "scripts": {
+    "check": "node --check src/index.js && node --check src/pipeline/getRecommendations.js && node --check src/judge/judgePrompt.js && node --check src/judge/rankProducts.js && node --check src/scraper/buildSearchQueries.js && node --check src/scraper/adapters/amazon.js && node --check src/scraper/adapters/myntra.js && node --check src/profile/userProfile.js"
+  }
+}
